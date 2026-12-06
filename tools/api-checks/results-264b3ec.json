@@ -1,0 +1,155 @@
+{
+  "branch": "feat/minimal-cart-and-viber-checkout",
+  "reviewedSha": "264b3ecb028b0d948b2dd1f18c7b880ce0599049",
+  "runOnSha": "264b3ecb028b0d948b2dd1f18c7b880ce0599049",
+  "date": "2026-12-04T20:47:50.709Z",
+  "results": [
+    {
+      "id": "A1",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "500 JSON: {\"ok\":false,\"message\":\"Не вдалося обробити замовлення. Спробуйте пізніше\"}",
+      "error": null
+    },
+    {
+      "id": "A2",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "500 JSON: {\"ok\":false,\"message\":\"Не вдалося обробити замовлення. Спробуйте пізніше\"}",
+      "error": null
+    },
+    {
+      "id": "A3",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "405 без Content-Type: Method not allowed",
+      "error": null
+    },
+    {
+      "id": "A4",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "400 без Content-Type: Invalid order",
+      "error": null
+    },
+    {
+      "id": "A5",
+      "meetsExpected": true,
+      "matchesBaseline": true,
+      "actual": "400 JSON: {\"ok\":false,\"message\":\"Перевірте дані замовлення, зокрема мобільний номер\"}",
+      "error": null
+    },
+    {
+      "id": "A6",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "400 без Content-Type: Один із товарів недоступний",
+      "error": null
+    },
+    {
+      "id": "A7",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "400 без Content-Type: Некоректна кількість товару",
+      "error": null
+    },
+    {
+      "id": "A8",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "400 без Content-Type: Один із товарів недоступний",
+      "error": null
+    },
+    {
+      "id": "A9",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "400 без Content-Type: Один із товарів недоступний",
+      "error": null
+    },
+    {
+      "id": "A10",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "400 без Content-Type: Доставка до Луцька доступна для замовлень від 500 грн",
+      "error": null
+    },
+    {
+      "id": "A11",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "200 JSON: {\"ok\":true}",
+      "error": null
+    },
+    {
+      "id": "A12",
+      "meetsExpected": true,
+      "matchesBaseline": true,
+      "actual": "200 JSON: {\"ok\":true}",
+      "error": null
+    },
+    {
+      "id": "A13",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "503 без Content-Type: Замовлення тимчасово недоступні",
+      "error": null
+    },
+    {
+      "id": "B1",
+      "meetsExpected": true,
+      "matchesBaseline": true,
+      "actual": "1-й: 200; 2-й: 200 (duplicate=true); повідомлень у Telegram: 1",
+      "error": null
+    },
+    {
+      "id": "B2",
+      "meetsExpected": true,
+      "matchesBaseline": true,
+      "actual": "Статуси: 200 і 409; повідомлень у Telegram: 1",
+      "error": null
+    },
+    {
+      "id": "B3",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "1-й: 500; повтор: 200; усього повідомлень у Telegram: 2",
+      "error": null
+    },
+    {
+      "id": "B4",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "1-й: 200; 2-й: 200 (duplicate=true); повідомлень у Telegram: 1",
+      "error": null
+    },
+    {
+      "id": "C1",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "Прийнято: 200/200; відповідей 429: 0; повідомлень у Telegram: 200",
+      "error": null
+    },
+    {
+      "id": "C2",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "502 без Content-Type: Не вдалося надіслати замовлення",
+      "error": null
+    },
+    {
+      "id": "C3",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "200; сума в повідомленні: 599400 грн; довжина повідомлення: 2953/4096",
+      "error": null
+    },
+    {
+      "id": "D1",
+      "meetsExpected": false,
+      "matchesBaseline": true,
+      "actual": "400 JSON: {\"ok\":false,\"message\":\"Перевірте дані замовлення, зокрема мобільний номер\"}",
+      "error": null
+    }
+  ]
+}
