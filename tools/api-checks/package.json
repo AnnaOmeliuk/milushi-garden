@@ -1,0 +1,13 @@
+{
+  "name": "milushi-api-checks",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Перевірки POST /api/orders з підміненим Telegram. Прив'язано до SHA 264b3ecb028b0d948b2dd1f18c7b880ce0599049.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check": "node run-checks.mjs --repo ../..",
+    "check:baseline": "node run-checks.mjs --repo ../.. --baseline",
+    "test": "REPO=../.. node --test orders.api.test.mjs"
+  }
+}
